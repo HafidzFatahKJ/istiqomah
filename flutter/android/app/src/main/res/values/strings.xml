@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Salat berikutnya, lima pintu salat, dan habit yang bisa dicentang</string>
+    <string name="widget_plan">Jadwal dan tugas</string>
+    <string name="widget_plan_description">Jadwal hari ini dan tugas yang bisa dicentang</string>
+</resources>

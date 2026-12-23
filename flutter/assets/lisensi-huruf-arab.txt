@@ -1,0 +1,6 @@
+LPMQ Isep Misbah
+Copyright (c) 2018, Lajnah Pentashihan Mushaf Al-Qur'an, Kementerian Agama Republik Indonesia <lajnah@kemenag.go.id>.
+
+Huruf standar mushaf Al-Qur'an Indonesia, dibagikan gratis oleh Lajnah Pentashihan Mushaf Al-Qur'an
+untuk penulisan teks Al-Qur'an. Berkas diambil dari github.com/yunanmr/almatsurat (fonts/lpmq.otf),
+nama dan versinya sudah diperiksa: "LPMQ Isep Misbah, Version 1.00; April 15, 2018".

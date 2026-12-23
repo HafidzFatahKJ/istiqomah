@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Teks dan pintu di sini hanya contoh untuk daftar pilihan widget. Isi sebenarnya dari TodayWidget. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="14dp" android:gravity="center_vertical">
+
+    <TextView android:id="@+id/widget_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end" android:text="Hari ini" android:textColor="@color/widget_soft" android:textSize="12sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="true" android:orientation="horizontal">
+        <TextView android:id="@+id/widget_salat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:maxLines="1" android:ellipsize="end" android:text="Ashar 15:10" android:textColor="@color/widget_accent" android:textSize="20sp" android:textStyle="bold" />
+        <Chronometer android:id="@+id/widget_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:fontFeatureSettings="tnum" android:maxLines="1" android:textColor="@color/widget_soft" android:textSize="12sp" android:visibility="gone" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/widget_doors" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="8dp" android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/door_1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/door_1_image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/door_subuh_open" />
+            <TextView android:id="@+id/door_1_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text="Subuh" android:textColor="@color/widget_soft" android:textSize="11sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/door_2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/door_2_image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/door_dzuhur_open" />
+            <TextView android:id="@+id/door_2_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text="Dzuhur" android:textColor="@color/widget_soft" android:textSize="11sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/door_3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/door_3_image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/door_ashar" />
+            <TextView android:id="@+id/door_3_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text="Ashar" android:textColor="@color/widget_soft" android:textSize="11sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/door_4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/door_4_image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/door_maghrib" />
+            <TextView android:id="@+id/door_4_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text="Maghrib" android:textColor="@color/widget_soft" android:textSize="11sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/door_5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/door_5_image" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:importantForAccessibility="no" android:scaleType="fitCenter" android:src="@drawable/door_isya" />
+            <TextView android:id="@+id/door_5_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end" android:text="Isya" android:textColor="@color/widget_soft" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/widget_habit" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:maxLines="1" android:ellipsize="end" android:text="Habit 5 dari 12" android:textColor="@color/widget_ink" android:textSize="13sp" />
+    <ProgressBar android:id="@+id/widget_bar" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="4dp" android:max="12" android:progress="5" android:progressDrawable="@drawable/widget_bar" />
+    <ListView android:id="@+id/widget_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="6dp" android:layout_weight="2" android:divider="@null" android:listSelector="@android:color/transparent" android:scrollbars="none" android:visibility="gone" />
+</LinearLayout>

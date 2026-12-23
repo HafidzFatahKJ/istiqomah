@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Suara dipanggil lewat nama, jadi harus disebut di sini supaya tidak dibuang dari APK rilis. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@raw/adzan,@raw/lonceng" />

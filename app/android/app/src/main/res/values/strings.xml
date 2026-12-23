@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Istiqomah</string>
+    <string name="title_activity_main">Istiqomah</string>
+    <string name="package_name">id.rutinpips.app</string>
+    <string name="custom_url_scheme">id.rutinpips.app</string>
+    <string name="widget_description">Salat berikutnya dan habit hari ini</string>
+</resources>
