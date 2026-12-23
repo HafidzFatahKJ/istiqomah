@@ -1,8 +1,21 @@
-# Istiqomah
+<img src="docs/gambar/kepala.png" width="100%" alt="Istiqomah, habit, ibadah, dan keuangan harian dalam satu aplikasi Android">
 
 Aplikasi Android untuk mencatat habit, ibadah, dan keuangan harian, dengan hiasan pixel bertema Arab. Semua data tersimpan di HP, tanpa akun.
 
-![Tampilan Istiqomah 7.0](docs/gambar/tampilan.png)
+## Tampilan
+
+<table>
+  <tr>
+    <td width="25%" align="center"><img src="docs/gambar/tugas.png" alt="Tugas"><br><b>Tugas</b></td>
+    <td width="25%" align="center"><img src="docs/gambar/pekan.png" alt="Jadwal pekan"><br><b>Jadwal pekan</b></td>
+    <td width="25%" align="center"><img src="docs/gambar/widget.png" alt="Widget"><br><b>Widget</b></td>
+    <td width="25%" align="center"><img src="docs/gambar/perkenalan.png" alt="Perkenalan"><br><b>Perkenalan</b></td>
+  </tr>
+</table>
+
+Di tablet, halaman Hari ini memakai tiga kolom:
+
+<img src="docs/gambar/beranda.png" width="100%" alt="Halaman Hari ini di tablet">
 
 ## Fitur
 
